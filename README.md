@@ -1,0 +1,2 @@
+# Legion-9i-18IAX10-300x600
+Legion-9i-18IAX10-300x600
